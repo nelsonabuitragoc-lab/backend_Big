@@ -1,0 +1,32 @@
+# FastAPI Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Big Data Processing
+dask[complete]
+pandas
+numpy
+pyarrow
+
+# Machine Learning
+scikit-learn
+joblib
+statsmodels
+
+# WebSockets
+python-socketio
+websockets
+
+# Data Validation & Utils
+python-dateutil
+python-dotenv
+
+# MQTT (para futuro)
+paho-mqtt
